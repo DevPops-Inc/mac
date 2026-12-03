@@ -95,7 +95,7 @@ install_kubernetes() {
     echo "Started installing Kubernetes at $(date)"
 
     install_minikube
-    install_kubernetes
+    install_kubectl
     tput setaf 2; echo "Successfully installed Kubernetes at $(date)"; tput sgr0
 
     end=$(date +%s)
