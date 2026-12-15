@@ -25,14 +25,14 @@ check_sl() {
     echo "Started checking steam locomotive at $(date)"
 
     if which -s sl; then
-        tput setaf 2; echo "steam locomotive is installed." tput sgr0
+        tput setaf 2; echo "steam locomotive is installed."; tput sgr0
 
         echo "Finished checking steam locomotive at $(date)"
         echo ""
 
         exit 0
     else
-        tput setaf 1; echo "steam locomotive is not installed." tput sgr0
+        tput setaf 1; echo "steam locomotive is not installed."; tput sgr0
 
         echo "Finished chekcing steam locomotive at $(date)"
         echo ""
@@ -48,7 +48,7 @@ check_homebrew() {
         echo "Finished checking Homebrew at $(date)"
         echo ""
     else 
-        tput setaf 1; printf "Homebrew is not installed."; tput sgr0
+        tput setaf 1; echo "Homebrew is not installed."; tput sgr0
 
         echo "Finished checking Homebrew at $(date)"
         echo ""
