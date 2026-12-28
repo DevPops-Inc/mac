@@ -11,7 +11,7 @@ destinationDir=$2
 check_os_for_mac() { 
     echo "Started checking operating system at $(date)"
 
-    if [[ $OSTYPE == 'darwin'* ]]; then 
+    if [[ "$OSTYPE" == 'darwin'* ]]; then 
         tput setaf 2; echo -e "Operating System:\n$(sw_vers)"; tput sgr0
 
         echo "Finished checking operating system at $(date)"
@@ -27,7 +27,7 @@ check_os_for_mac() {
 }
 
 get_source_dir() {
-    if [ -z $sourceDir ]; then 
+    if [ -z "$sourceDir" ]; then 
         read -p "Please type the source directory and press \"return\" key (Example: /Users/Vic/Desktop/Games): " sourceDir
 
         echo ""
@@ -37,7 +37,7 @@ get_source_dir() {
 }
 
 get_destination_dir() {
-    if [ -z $destinationDir ]; then 
+    if [ -z "$destinationDir" ]; then 
         read -p "Please type the destination directory and press \"return\" key (Example: /Users/Vic/Documents/Games): " destinationDir
 
         echo ""
@@ -56,17 +56,17 @@ check_parameters() {
     echo "destinationDir: $destinationDir"
     echo "-------------------------------"
 
-    if [ -z $sourceDir ]; then 
+    if [ -z "$sourceDir" ]; then 
         tput setaf 1; echo "sourceDir is not set."; tput sgr0
         valid="false"
     fi
     
-    if [ -z $destinationDir ]; then 
+    if [ -z "$destinationDir" ]; then 
         tput setaf 1; echo "destinationDir is not set."; tput sgr0
         valid="false"
     fi
 
-    if [ $valid == "true" ]; then 
+    if [ "$valid" == "true" ]; then 
         tput setaf 2; echo "All parameter check(s) passed."; tput sgr0
 
         echo "Finished checking parameter(s) at $(date)"
