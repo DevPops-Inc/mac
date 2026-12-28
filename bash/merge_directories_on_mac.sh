@@ -91,8 +91,6 @@ merge_directories_on_mac() {
 
     start=$(date +%s)
     echo "Started merging directories at $(date)"
-
-    ditto $sourceDir $destinationDir -v
     
     dirs=("$sourceDir" "$destinationDir")
 
@@ -103,10 +101,12 @@ merge_directories_on_mac() {
         fi
     done
 
+    ditto $sourceDir $destinationDir -v
+
     tput setaf 2; echo "Successfully merged directories."; tput sgr0
 
     ls $destinationDir
-    
+
     end=$(date +%s)
     echo "Finished merging directories at $(date)"
 
