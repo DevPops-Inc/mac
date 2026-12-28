@@ -94,6 +94,15 @@ merge_directories_on_mac() {
 
     ditto $sourceDir $destinationDir -v
     
+    dirs=("$sourceDir" "$destinationDir")
+
+    for dir in "${dirs[@]}"; do
+        if [[ ! -d "$dir" ]]; then 
+            tput setaf 1; echo "$dir is invalid directory."; tput sgr0
+            exit 1
+        fi
+    done
+
     tput setaf 2; echo "Successfully merged directories."; tput sgr0
 
     end=$(date +%s)
