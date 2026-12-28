@@ -105,6 +105,8 @@ merge_directories_on_mac() {
 
     tput setaf 2; echo "Successfully merged directories."; tput sgr0
 
+    ls $destinationDir
+    
     end=$(date +%s)
     echo "Finished merging directories at $(date)"
 
