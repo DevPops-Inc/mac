@@ -3,7 +3,7 @@ set -e
 
 # merge directories on Mac
 
-# you can run this script with: ./merge_folders_on_mac.sh < source directory > < destination directory > 
+# you can run this script with: ./merge_folders_on_mac.sh "< source directory >" "< destination directory >"" 
 
 sourceDir=$1
 destinationDir=$2 
