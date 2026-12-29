@@ -75,7 +75,7 @@ run_mac_maintenance() {
     echo "Would you like to install Mac updates now?"
     read -p "Please type \"Y\" or \"N\" and press \"return\" key: " answer
 
-    if [[ $answer == 'Y' || 'y' ]]; then
+    if [[ "$answer" == 'Y' || 'y' ]]; then
         install_mac_updates
     fi
 
