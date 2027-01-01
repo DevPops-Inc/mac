@@ -67,7 +67,7 @@ check_parameters() {
         valid="false"
     fi
 
-    if [[ $valid == "true" ]]; then
+    if [[ "$valid" == "true" ]]; then
         tput setaf 2; echo "All parameter check(s) passed."; tput sgr0
 
         echo "Finished checking parameter(s) at $(date)"
