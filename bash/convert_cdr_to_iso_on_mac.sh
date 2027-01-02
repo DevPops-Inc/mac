@@ -47,6 +47,7 @@ check_parameters() {
     if [[ -z "$filename" ]]; then 
         tput setaf 1; echo "filename is not set."; tput sgr0
         valid="false"
+    fi
 
     if [[ "$valid" == "true" ]]; then 
         tput setaf 2; echo "All parameter check(s) passed."; tput sgr0
