@@ -56,6 +56,16 @@ check_parameters() {
     echo "destination: $destination"
     echo "-------------------------"
 
+    if [[ -z "$source" ]]; then
+        tput setaf 1; echo "source is not set."; tput sgr0
+        valid="false"
+    fi
+
+    if [[ -z "$destination" ]]; then
+        tput setaf 1; echo "destination is not set."; tput sgr0
+        valid="false"
+    fi
+
     if [[ "$valid" == "true" ]]; then 
         tput setaf 2; echo "All parameter check(s) passed."; tput sgr0
 
